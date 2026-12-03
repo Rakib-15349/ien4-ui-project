@@ -110,3 +110,7 @@ A 3–5 minute demonstration video will be added here:
 ## 12. Academic Integrity
 
 The student should understand and be able to explain the source code, conduct genuine usability testing, document authentic results, and provide evidence of the implemented features.
+
+## 10. Demo Video
+
+[Watch NOVA Finance Demo](https://1drv.ms/v/c/3487f6986c528a3e/IQA8HyXRi-CBSYkuatUzqIrxARAAMTJgSZCndxIFgmLlyrw?e=5ykUWR )
