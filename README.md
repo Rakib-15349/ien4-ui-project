@@ -1,58 +1,112 @@
 # NOVA Finance — Personal Expense & Budget Tracker
+# NOVA Finance – Personal Expense & Budget Tracker
 
 **Course:** Naudotojo sąsajos programavimas — User Interface Programming  
 **Group:** IEN4  
-**Project:** Individual Desktop GUI Application
+**Project Type:** Individual Desktop GUI Application
 
-## Description
-NOVA Finance is a desktop application for recording income and expenses, searching and filtering financial records, setting monthly category budgets, reviewing monthly summaries, and saving data locally in SQLite.
+## 1. Project Description
 
-## Technology
-Python 3, Tkinter/ttk, SQLite, unittest, Git and GitHub.
+NOVA Finance is a desktop application designed to help users manage personal income and expenses. Users can record financial transactions, search and filter records, set monthly category budgets, review financial summaries, and store their data locally using SQLite.
 
-## Features
-- Dashboard with monthly income, expenses, balance and recent transactions
-- Full transaction CRUD
-- Search by description/category
-- Filter by category, transaction type and date range
-- Field-specific validation messages
-- SQLite persistence
-- Monthly category budgets with create/update/delete
+## 2. Technologies Used
+
+- Python 3
+- Tkinter / ttk
+- SQLite
+- unittest
+- Git and GitHub
+
+## 3. Main Features
+
+- Dashboard displaying monthly income, expenses, balance, and recent transactions
+- Full transaction CRUD (Create, Read, Update, Delete)
+- Search by description and category
+- Filters by category, transaction type, and date range
+- Input validation with clear error messages
+- SQLite database persistence
+- Monthly category budget management
 - Reports with category spending bars and budget status
 - Currency and light/dark theme preferences
-- Menu bar, keyboard shortcuts, confirmation dialogs
+- Menu bar and keyboard shortcuts
+- Confirmation dialogs
 - CSV export and database backup
-- Resizable layouts
+- Resizable application layouts
 
-## Run
-1. Install Python 3.10+ and ensure Tkinter is included.
+## 4. Installation and Running
+
+**Requirements:** Python 3.10 or later with Tkinter included.
+
+1. Download or clone this repository.
 2. Open the project root folder in VS Code.
-3. In terminal run `python main.py`.
+3. Open a terminal.
+4. Run:
+
+```bash
+python main.py
+```
 
 No external Python packages are required.
 
-## Tests
-Run `python -m unittest discover -s tests -v`.
+## 5. Running Tests
 
-## Requirements and user stories
-See `docs/requirements/requirements.md`.
+Run the unit tests using:
 
-## Wireframes
-See `docs/wireframes/`.
+```bash
+python -m unittest discover -s tests -v
+```
 
-## Usability testing
-Use `docs/usability-testing/test-plan.md` and `results-template.csv`. Test with three people outside the group, record actual task success/time/problems, and document at least three fixes with before/after screenshots. Do not invent test results.
+## 6. Requirements and User Stories
 
-## Screenshots
-Save genuine screenshots in `docs/screenshots/`. Use `before/` and `after/` for usability fixes.
+Project requirements, target users, personas, and user stories are documented in:
 
-## Demo video
-Add the actual 3–5 minute demonstration video URL here before submission.
+`docs/requirements/requirements.md`
 
-## Known issues
-- This is a local single-user application; it does not connect to online banking.
-- The student must complete real usability testing, add real screenshots, record actual fixes, create the public GitHub repository, invite `themanoftalent`, and add the real demo-video link before submitting.
-- The application should be tested on the student's own Windows computer and any issues discovered should be fixed and re-tested.
+## 7. Wireframes and Navigation
 
-## Academic integrity
-The student should understand and be able to explain the code, perform their own usability testing, and submit authentic evidence.
+The low-fidelity wireframes for the application windows and the navigation map are available in:
+
+`docs/wireframes/`
+
+## 8. Usability Testing
+
+Usability testing is conducted with three participants outside the project group.
+
+The testing documentation includes:
+- Task success and completion time
+- Participant feedback
+- Problems encountered
+- Nielsen's 10 usability heuristics
+- At least three documented usability improvements
+
+See:
+
+`docs/usability-testing/`
+
+Only actual testing results should be reported.
+
+## 9. Screenshots
+
+Application screenshots and usability improvement evidence are stored in:
+
+`docs/screenshots/`
+
+- `before/` – screenshots before improvements
+- `after/` – screenshots after improvements
+
+## 10. Demo Video
+
+A 3–5 minute demonstration video will be added here:
+
+**Demo Video:** [Add the actual video URL before submission]
+
+## 11. Known Issues and Limitations
+
+- This is a local, single-user application.
+- It does not connect to online banking services.
+- The application should be tested on the target Windows environment before final submission.
+- Actual usability evidence and the demonstration video must be included before submission.
+
+## 12. Academic Integrity
+
+The student should understand and be able to explain the source code, conduct genuine usability testing, document authentic results, and provide evidence of the implemented features.
