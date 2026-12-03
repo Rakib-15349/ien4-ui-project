@@ -1,0 +1,9 @@
+Dashboard
+  ├── Transactions
+  │     └── Transaction Form (Add / Edit) → Save or Cancel → Transactions
+  ├── Reports & Budget
+  │     ├── Monthly report
+  │     └── Category budget management
+  └── Settings
+        ├── Currency
+        └── Light / Dark appearance

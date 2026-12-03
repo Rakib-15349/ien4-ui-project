@@ -1,0 +1,10 @@
+participant,task,success,time_seconds,problem_or_observation,comment
+P1,Add income,,,,
+P1,Add expense,,,,
+P1,Search/filter transaction,,,,
+P2,Edit transaction,,,,
+P2,Set monthly budget,,,,
+P2,View report,,,,
+P3,Add transaction,,,,
+P3,Search transaction,,,,
+P3,Delete transaction,,,,
