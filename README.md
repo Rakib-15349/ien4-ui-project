@@ -113,4 +113,6 @@ The student should understand and be able to explain the source code, conduct ge
 
 ## 10. Demo Video
 
-[Watch NOVA Finance Demo](https://1drv.ms/v/c/3487f6986c528a3e/IQA8HyXRi-CBSYkuatUzqIrxARAAMTJgSZCndxIFgmLlyrw?e=5ykUWR )
+The NOVA Finance application demonstration video is available below:
+
+[Watch NOVA Finance Demo Video](https://1drv.ms/v/c/3487f6986c528a3e/IQA8HyXRi-CBSYkuatUzqIrxARAAMTJgSZCndxIFgmLlyrw?e=5ykUWR)
